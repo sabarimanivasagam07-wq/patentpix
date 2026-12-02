@@ -1,5 +1,7 @@
 # PATENTPIX AI — AI-Powered Patent Claims Visualizer
+ppt link 
 
+https://docs.google.com/presentation/d/1kBh882vXR9S0GAAJ1ZrgrwfD1elxAaxT/edit?usp=sharing&ouid=112283832587895024932&rtpof=true&sd=true
 > **Complex Patents. Clear Understanding.**  
 > Transform dense patent PDFs and claim specifications into plain-English translations, claim dependency trees, interactive Mermaid.js architecture diagrams, grounded cited Q&A, and executive ReportLab PDF reports.
 
